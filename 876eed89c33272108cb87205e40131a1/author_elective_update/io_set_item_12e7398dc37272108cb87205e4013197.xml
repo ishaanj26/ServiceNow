@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="io_set_item">
+    <io_set_item action="DELETE">
+        <order/>
+        <sc_cat_item display_value="Laptop Request">d8f6b90dc37272108cb87205e4013108</sc_cat_item>
+        <sys_class_name>io_set_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-30 21:12:26</sys_created_on>
+        <sys_id>12e7398dc37272108cb87205e4013197</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.Laptop Request</sys_name>
+        <sys_package display_value="Laptop Request" source="x_1863295_laptop_0">876eed89c33272108cb87205e40131a1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request">876eed89c33272108cb87205e40131a1</sys_scope>
+        <sys_update_name>io_set_item_12e7398dc37272108cb87205e4013197</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-30 21:12:26</sys_updated_on>
+        <variable_set/>
+    </io_set_item>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Laptop Request">876eed89c33272108cb87205e40131a1</application>
+        <file_path/>
+        <instance_id>947dc5091b2e7558fe1b43f4bd4bcb66</instance_id>
+        <instance_name>dev211490</instance_name>
+        <name>io_set_item_12e7398dc37272108cb87205e4013197</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="io_set_item"><io_set_item action="INSERT_OR_UPDATE"><order/><sc_cat_item display_value="Laptop Request">d8f6b90dc37272108cb87205e4013108</sc_cat_item><sys_class_name>io_set_item</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-30 21:12:26</sys_created_on><sys_id>12e7398dc37272108cb87205e4013197</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.Laptop Request</sys_name><sys_package display_value="Laptop Request" source="x_1863295_laptop_0">876eed89c33272108cb87205e40131a1</sys_package><sys_policy/><sys_scope display_value="Laptop Request">876eed89c33272108cb87205e40131a1</sys_scope><sys_update_name>io_set_item_12e7398dc37272108cb87205e4013197</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-30 21:12:26</sys_updated_on><variable_set/></io_set_item></record_update>]]></payload>
+        <payload_hash>1085440740</payload_hash>
+        <record_name>.Laptop Request</record_name>
+        <reverted_from/>
+        <source>60be69c9c33272108cb87205e40131cc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-30 21:12:26</sys_created_on>
+        <sys_id>ca18bd8dc37272108cb87205e4013150</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c10c0088f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-30 21:12:26</sys_updated_on>
+        <type>Catalog Variable Set</type>
+        <update_guid>0e18bd8dc672721058df078c8b49af36</update_guid>
+        <update_guid_history>0e18bd8dc672721058df078c8b49af36:1085440740</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value=".Laptop Request">29d8b501c3b272108cb87205e4013164</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-30 21:15:41</sys_created_on>
+        <sys_db_object display_value="" name="io_set_item">io_set_item</sys_db_object>
+        <sys_id>7e8e0589438d41898adc20583e045b69</sys_id>
+        <sys_metadata>12e7398dc37272108cb87205e4013197</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.Laptop Request</sys_name>
+        <sys_package display_value="Laptop Request" source="x_1863295_laptop_0">876eed89c33272108cb87205e40131a1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request">876eed89c33272108cb87205e40131a1</sys_scope>
+        <sys_scope_delete display_value="">a59e41e671e54aa8a6f69feaa436ec40</sys_scope_delete>
+        <sys_update_name>io_set_item_12e7398dc37272108cb87205e4013197</sys_update_name>
+        <sys_update_version display_value="io_set_item_12e7398dc37272108cb87205e4013197">ca18bd8dc37272108cb87205e4013150</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-30 21:15:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

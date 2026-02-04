@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Laptop Type">1e5a79c1c3b272108cb87205e4013158</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-30 21:25:52</sys_created_on>
+        <sys_id>dd1b35c1c3b272108cb87205e401311c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Macbook</sys_name>
+        <sys_package display_value="Laptop Request" source="x_1863295_laptop_0">876eed89c33272108cb87205e40131a1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request">876eed89c33272108cb87205e40131a1</sys_scope>
+        <sys_update_name>question_choice_dd1b35c1c3b272108cb87205e401311c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-30 21:25:52</sys_updated_on>
+        <text>Macbook</text>
+        <value>Macbook</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=dd1b35c1c3b272108cb87205e401311c"/>
+</record_update>
